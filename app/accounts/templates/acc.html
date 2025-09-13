@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+<h1>
+    main Hello
+</h1>
+
+<ul>
+    <li>
+        <a href="{% url 'signup' %}">Signup</a>
+    </li>
+    <li>
+        <a href="{% url 'login' %}">Login</a>
+    </li>
+</ul>
+{% endblock %}
